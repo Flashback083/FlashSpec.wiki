@@ -1,4 +1,4 @@
-Plugin that add somes spec that you can use in lots of pixelmon commands like /pokeedit or /pokegive !
+Plugin that add somes spec that you can use in lots of pixelmon commands like /pokeedit or /pokegive ! Also work for PixelmonSpawner
 List of Spec actually in the plugin : 
 - [Moves](https://github.com/Flashback083/FlashSpec/wiki/Move-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
