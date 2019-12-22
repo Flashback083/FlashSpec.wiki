@@ -1,4 +1,5 @@
 Change the mode of a wild pixelmon (not working for pixelmon spawner block)
+
 | List of spec | Example | More info |
 | --- | --- | --- |
 | ai | ai:aggressive | Set the pixelmon in aggressive mode |
