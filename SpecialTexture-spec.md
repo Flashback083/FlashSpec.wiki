@@ -7,6 +7,6 @@ Set one of special texture for the pokemon
 
 | List of spec | Example | More info |
 | --- | --- | --- |
-| sptexture | sptexture :1 | Give a pokemon with Roasted texture (Need to be available for this pokemon) |
-| sptexture | sptexture :2 | Give a pokemon with Zombie texture (Need to be available for this pokemon) |
-| sptexture | sptexture :4 | Give a pokemon with Drowned texture (Need to be available for this pokemon) |
+| sptexture | sptexture:1 | Give a pokemon with Roasted texture (Need to be available for this pokemon) |
+| sptexture | sptexture:2 | Give a pokemon with Zombie texture (Need to be available for this pokemon) |
+| sptexture | sptexture:4 | Give a pokemon with Drowned texture (Need to be available for this pokemon) |
