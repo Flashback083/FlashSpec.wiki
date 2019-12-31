@@ -14,3 +14,4 @@ List of Spec actually in the plugin :
 - [Texture (from m1zark)](https://github.com/Flashback083/FlashSpec/wiki/Texture-spec)
 - [Uncatchable (from m1zark and improved by me)](https://github.com/Flashback083/FlashSpec/wiki/Uncatchable-&-Unbattleable)
 - [Unbattleable](https://github.com/Flashback083/FlashSpec/wiki/Uncatchable-&-Unbattleable)
+- [Unevo/Unlevel](https://github.com/Flashback083/FlashSpec/wiki/Unevo-Unlevel-spec)
