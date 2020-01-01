@@ -1,4 +1,4 @@
-## SpecialTexture:
+# SpecialTexture:
 Set one of special texture for the pokemon 
 <br>0: None
 <br>1: Roasted
@@ -12,7 +12,7 @@ Set one of special texture for the pokemon
 | sptexture | sptexture:2 | Give a pokemon with Zombie texture (Need to be available for this pokemon) |
 | sptexture | sptexture:4 | Give a pokemon with Drowned texture (Need to be available for this pokemon) |
 
-### Texture:
+# Texture:
 Define a texture for a pokemon (custom texture)
 
 | List of spec | Example | More info |
