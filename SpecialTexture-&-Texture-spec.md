@@ -4,7 +4,7 @@ Set one of special texture for the pokemon
 <br>1: Roasted
 <br>2: Zombie
 <br>3: Online
-<br>4: Drowned (Thanks EndOFile for the value)
+<br>4: Drowned
 
 | List of spec | Example | More info |
 | --- | --- | --- |
