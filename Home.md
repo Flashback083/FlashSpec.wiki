@@ -1,10 +1,10 @@
 Plugin that add somes spec that you can use in lots of pixelmon commands like /pokeedit or /pokegive ! Also work for PixelmonSpawner
 List of Spec actually in the plugin : 
+- [Ability (Set Hidden AB possible)](https://github.com/Flashback083/FlashSpec/wiki/Ability-spec)
 - [Moves](https://github.com/Flashback083/FlashSpec/wiki/Move-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
 - [Leg & Ultrabeast](https://github.com/Flashback083/FlashSpec/wiki/Leg-UB-spec)
 - [Type (match/dev side only)](https://github.com/Flashback083/FlashSpec/wiki/Type-spec)
-- [Ability (Set Hidden AB possible)](https://github.com/Flashback083/FlashSpec/wiki/Ability-spec)
 - [AI (Set aggro of pokemon)](https://github.com/Flashback083/FlashSpec/wiki/AI-spec)
 - [MinIvpercent (from m1zark)](https://github.com/Flashback083/FlashSpec/wiki/MinIvpercent-spec)
 - [Nickname](https://github.com/Flashback083/FlashSpec/wiki/Nickname-spec)
