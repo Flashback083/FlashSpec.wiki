@@ -2,6 +2,7 @@ Plugin that add somes spec that you can use in lots of pixelmon commands like /p
 List of Spec actually in the plugin : 
 - [Ability (Set Hidden AB possible)](https://github.com/Flashback083/FlashSpec/wiki/Ability-spec)
 - [AI (Set aggro of pokemon)](https://github.com/Flashback083/FlashSpec/wiki/AI-spec)
+- [Entity Particles](https://github.com/Flashback083/FlashSpec/wiki/Aura-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
 - [Leg & Ultrabeast](https://github.com/Flashback083/FlashSpec/wiki/Leg-&-Ultrabeast-spec)
 - [MinIvpercent](https://github.com/Flashback083/FlashSpec/wiki/MinIvpercent-spec)
