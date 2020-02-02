@@ -11,7 +11,7 @@ List of Spec actually in the plugin :
 - [Numivs](https://github.com/Flashback083/FlashSpec/wiki/Numivs-spec)
 - [NumMaxIvs](https://github.com/Flashback083/FlashSpec/wiki/Nummaxivs-spec)
 - [OriginalTrainer](https://github.com/Flashback083/FlashSpec/wiki/OriginalTrainer-spec)
-- [SpecialTexture & Texture](https://github.com/Flashback083/FlashSpec/wiki/SpecialTexture-&-Texture-spec)
+- [Texture](https://github.com/Flashback083/FlashSpec/wiki/SpecialTexture-&-Texture-spec)
 - [Type (match/dev side only)](https://github.com/Flashback083/FlashSpec/wiki/Type-spec)
 - [Uncatchable & Unbattleable](https://github.com/Flashback083/FlashSpec/wiki/Uncatchable-&-Unbattleable-spec)
 - [Unevo & Unlevel](https://github.com/Flashback083/FlashSpec/wiki/Unevo-&-Unlevel-spec)
