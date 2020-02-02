@@ -1,4 +1,4 @@
-This spec is usefull only for MATCH spec, so its useless to use it in /pokegive command, but its more usefull for plugin pixelmon.
+This spec does not work with any leg/ub specs.
 
 | List of spec | Example | More info |
 | --- | --- | --- |
