@@ -5,6 +5,7 @@ List of Spec actually in the plugin :
 - [Entity Particles](https://github.com/Flashback083/FlashSpec/wiki/Aura-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
 - [Leg & Ultrabeast](https://github.com/Flashback083/FlashSpec/wiki/Leg-&-Ultrabeast-spec)
+- [LevelChange](https://github.com/Flashback083/FlashSpec/wiki/LevelChange-spec)
 - [MinIvpercent](https://github.com/Flashback083/FlashSpec/wiki/MinIvpercent-spec)
 - [Moves](https://github.com/Flashback083/FlashSpec/wiki/Move-spec)
 - [Nickname](https://github.com/Flashback083/FlashSpec/wiki/Nickname-spec)
