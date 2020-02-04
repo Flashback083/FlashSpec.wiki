@@ -2,6 +2,6 @@ This spec does not work with any leg/ub specs.
 
 | List of spec | Example | More info |
 | --- | --- | --- |
-| type1 | type1:Fire | Return true if the first type of the pokemon is Fire. |
-| type2 | type2:Water | Return true if the second type of the pokemon is Water. |
-| type | type:Dark | Return true if the first OR the second type of the pokemon is Dark. |
+| type1 | type1:Fire | Give pokemon where the first type is a Fire |
+| type2 | type2:Water |  Give pokemon where the second type is a Water |
+| type | type:Dark |  Give pokemon where the first OR the second type of the pokemon is Dark. |
