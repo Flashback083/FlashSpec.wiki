@@ -16,3 +16,4 @@ List of Spec actually in the plugin :
 - [Type (match/dev side only)](https://github.com/Flashback083/FlashSpec/wiki/Type-spec)
 - [Uncatchable & Unbattleable](https://github.com/Flashback083/FlashSpec/wiki/Uncatchable-&-Unbattleable-spec)
 - [Unevo & Unlevel](https://github.com/Flashback083/FlashSpec/wiki/Unevo-&-Unlevel-spec)
+- [Untrashable](https://github.com/Flashback083/FlashSpec/wiki/Untrashable-spec)
