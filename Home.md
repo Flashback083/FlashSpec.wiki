@@ -2,6 +2,8 @@ Plugin that add somes spec that you can use in lots of pixelmon commands like /p
 List of Spec actually in the plugin : 
 - [Ability (Set Hidden AB possible)](https://github.com/Flashback083/FlashSpec/wiki/Ability-spec)
 - [AI (Set aggro of pokemon)](https://github.com/Flashback083/FlashSpec/wiki/AI-spec)
+- [Aura](https://github.com/Flashback083/FlashSpec/wiki/Aura-spec)
+- [DropItem/DropItemSaver & DropChance](https://github.com/Flashback083/FlashSpec/wiki/DropItem-DropItemSaver-&-DropChance-spec)
 - [Entity Particles](https://github.com/Flashback083/FlashSpec/wiki/Aura-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
 - [Leg & Ultrabeast](https://github.com/Flashback083/FlashSpec/wiki/Leg-&-Ultrabeast-spec)
@@ -15,5 +17,6 @@ List of Spec actually in the plugin :
 - [Texture](https://github.com/Flashback083/FlashSpec/wiki/SpecialTexture-&-Texture-spec)
 - [Type (match/dev side only)](https://github.com/Flashback083/FlashSpec/wiki/Type-spec)
 - [Uncatchable & Unbattleable](https://github.com/Flashback083/FlashSpec/wiki/Uncatchable-&-Unbattleable-spec)
+- [Undropable](https://github.com/Flashback083/FlashSpec/wiki/Undropable-spec)
 - [Unevo & Unlevel](https://github.com/Flashback083/FlashSpec/wiki/Unevo-&-Unlevel-spec)
 - [Untrashable](https://github.com/Flashback083/FlashSpec/wiki/Untrashable-spec)
