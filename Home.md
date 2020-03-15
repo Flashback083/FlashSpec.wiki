@@ -19,4 +19,5 @@ List of Spec actually in the plugin :
 - [Uncatchable & Unbattleable](https://github.com/Flashback083/FlashSpec/wiki/Uncatchable-&-Unbattleable-spec)
 - [Undropable](https://github.com/Flashback083/FlashSpec/wiki/Undropable-spec)
 - [Unevo & Unlevel](https://github.com/Flashback083/FlashSpec/wiki/Unevo-&-Unlevel-spec)
+- [Unmegaout](https://github.com/Flashback083/FlashSpec/wiki/Unmegaout-spec)
 - [Untrashable](https://github.com/Flashback083/FlashSpec/wiki/Untrashable-spec)
