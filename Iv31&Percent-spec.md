@@ -17,4 +17,5 @@ Spec to set how much ivs at 31 the pokemon WILL have and with minimum%
 |  3 | 50% | 97% |
 |  4 | 66% | 97% |
 |  5 | 83% | 98% |
+
 For 6 ivs at 31, just use the minivpercent spec or numivs spec.
