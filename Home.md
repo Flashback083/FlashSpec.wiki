@@ -6,6 +6,7 @@ List of Spec actually in the plugin :
 - [DropItem/DropItemSaver & DropChance](https://github.com/Flashback083/FlashSpec/wiki/DropItem-DropItemSaver-&-DropChance-spec)
 - [Entity Particles](https://github.com/Flashback083/FlashSpec/wiki/Aura-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
+- [Iv31&Percent spec](https://github.com/Flashback083/FlashSpec/wiki/Iv31&Percent-spec)
 - [Leg & Ultrabeast](https://github.com/Flashback083/FlashSpec/wiki/Leg-&-Ultrabeast-spec)
 - [LevelChange & LevelRange](https://github.com/Flashback083/FlashSpec/wiki/LevelChange-&-LevelRange-spec)
 - [MinIvpercent](https://github.com/Flashback083/FlashSpec/wiki/MinIvpercent-spec)
