@@ -18,6 +18,7 @@ List of Spec actually in the plugin :
 - [OriginalTrainer](https://github.com/Flashback083/FlashSpec/wiki/OriginalTrainer-spec)
 - [Reggsteps](https://github.com/Flashback083/FlashSpec/wiki/Reggsteps-spec)
 - [Texture](https://github.com/Flashback083/FlashSpec/wiki/SpecialTexture-&-Texture-spec)
+- [Time spawn](https://github.com/Flashback083/FlashSpec/wiki/Tick-spawn-Spec)
 - [Type (match/dev side only)](https://github.com/Flashback083/FlashSpec/wiki/Type-spec)
 - [Uncatchable & Unbattleable](https://github.com/Flashback083/FlashSpec/wiki/Uncatchable-&-Unbattleable-spec)
 - [Undropable](https://github.com/Flashback083/FlashSpec/wiki/Undropable-spec)
