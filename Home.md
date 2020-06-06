@@ -25,4 +25,5 @@ List of Spec actually in the plugin :
 - [Unhatchable](https://github.com/Flashback083/FlashSpec/wiki/Unhatchable-spec)
 - [Unmegaout](https://github.com/Flashback083/FlashSpec/wiki/Unmegaout-spec)
 - [Unnickable](https://github.com/Flashback083/FlashSpec/wiki/Unnickable-spec)
+- [Unpokedexable](https://github.com/Flashback083/FlashSpec/wiki/Unpokedexable-spec)
 - [Untrashable](https://github.com/Flashback083/FlashSpec/wiki/Untrashable-spec)
