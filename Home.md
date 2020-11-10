@@ -11,6 +11,7 @@ List of Spec actually in the plugin :
 - [Iv31&Percent spec](https://github.com/Flashback083/FlashSpec/wiki/Iv31&Percent-spec)
 - [Leg & Ultrabeast](https://github.com/Flashback083/FlashSpec/wiki/Leg-&-Ultrabeast-spec)
 - [LevelChange & LevelRange](https://github.com/Flashback083/FlashSpec/wiki/LevelChange-&-LevelRange-spec)
+- [Match](https://github.com/Flashback083/FlashSpec/wiki/Match-Spec)
 - [MinIvpercent](https://github.com/Flashback083/FlashSpec/wiki/MinIvpercent-spec)
 - [Moves](https://github.com/Flashback083/FlashSpec/wiki/Move-spec)
 - [Nickname](https://github.com/Flashback083/FlashSpec/wiki/Nickname-spec)
