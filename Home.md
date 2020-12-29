@@ -6,7 +6,7 @@ List of Spec actually in the plugin :
 - [DropItem/DropItemSaver & DropChance](https://github.com/Flashback083/FlashSpec/wiki/DropItem-DropItemSaver-&-DropChance-spec)
 - [EggGroup](https://github.com/Flashback083/FlashSpec/wiki/EggGroup-spec-(Only-for-matching))
 - [Entity Particles](https://github.com/Flashback083/FlashSpec/wiki/Aura-spec)
-- [Happiness](https://github.com/Flashback083/FlashSpec/wiki/Happiness-spec)
+- [Happiness/Happinessc](https://github.com/Flashback083/FlashSpec/wiki/Happiness-Happinessc-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
 - [Iv31&Percent spec](https://github.com/Flashback083/FlashSpec/wiki/Iv31&Percent-spec)
 - [Leg & Ultrabeast](https://github.com/Flashback083/FlashSpec/wiki/Leg-&-Ultrabeast-spec)
