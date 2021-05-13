@@ -9,3 +9,4 @@ This page is for specs which only work for matching, that mean a pokeedit or pok
 | knowsmove | knowsmove:Quick_Attack | Will return true if the pokemon have the Quick Attack move (or whatever move you set) |
 | egggroup | egggroup:Mineral | Will return true if the pokemon match which his egg group |
 | hascustomtexture | hascustomtexture:Test | Will return true if the pokemon match which the specified texture |
+| isBoss | isBoss | Will return true if the wild pokemon is a boss, no matter of the level |
