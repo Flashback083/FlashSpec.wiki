@@ -1,5 +1,5 @@
 Plugin that add somes spec that you can use in lots of pixelmon commands like /pokeedit or /pokegive ! Also work for PixelmonSpawner
-List of Spec actually in the plugin : 
+<br>List of Spec actually in the plugin : 
 - [Ability (Set Hidden AB possible)](https://github.com/Flashback083/FlashSpec/wiki/Ability-spec)
 - [AI (Set aggro of pokemon)](https://github.com/Flashback083/FlashSpec/wiki/AI-spec)
 - [Aura](https://github.com/Flashback083/FlashSpec/wiki/Aura-spec)
