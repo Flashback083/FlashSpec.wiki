@@ -1,4 +1,4 @@
-Make pokemon spawn with a real time !
+Make pokemon spawn with a real time ! (Not tested yet !)
 
 | List of spec | Example | More info |
 | --- | --- | --- |
