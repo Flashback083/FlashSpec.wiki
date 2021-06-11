@@ -10,6 +10,7 @@ Plugin that add somes spec that you can use in lots of pixelmon commands like /p
 - [CustomTextureChance](https://github.com/Flashback083/FlashSpec/wiki/CustomTextureChance-spec)
 - [DropItem/DropItemSaver & DropChance](https://github.com/Flashback083/FlashSpec/wiki/DropItem-DropItemSaver-&-DropChance-spec)
 - [EggGroup](https://github.com/Flashback083/FlashSpec/wiki/EggGroup-spec-(Only-for-matching))
+- [Fdate](https://github.com/Flashback083/FlashSpec/wiki/Fdate-spec)
 - [FormChance](https://github.com/Flashback083/FlashSpec/wiki/FormChance-spec)
 - [GEVs](https://github.com/Flashback083/FlashSpec/wiki/GEVs)
 - [Hachance](https://github.com/Flashback083/FlashSpec/wiki/Hachance)
