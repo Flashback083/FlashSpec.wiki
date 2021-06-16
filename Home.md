@@ -13,6 +13,7 @@ Plugin that add somes spec that you can use in lots of pixelmon commands like /p
 - [Fdate](https://github.com/Flashback083/FlashSpec/wiki/Fdate-spec)
 - [FormChance](https://github.com/Flashback083/FlashSpec/wiki/FormChance-spec)
 - [GEVs](https://github.com/Flashback083/FlashSpec/wiki/GEVs)
+- [GiveIVs](https://github.com/Flashback083/FlashSpec/wiki/Give-IVs-spec)
 - [Hachance](https://github.com/Flashback083/FlashSpec/wiki/Hachance)
 - [Happiness/Happinessc](https://github.com/Flashback083/FlashSpec/wiki/Happiness-Happinessc-spec)
 - [HeldItem](https://github.com/Flashback083/FlashSpec/wiki/HeldItem-spec)
