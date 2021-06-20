@@ -11,3 +11,4 @@ This page is for specs which only work for matching, that mean a pokeedit or pok
 | hascustomtexture | hascustomtexture:Test | Will return true if the pokemon match which the specified texture |
 | isBoss | isBoss | Will return true if the wild pokemon is a boss, no matter of the level |
 | isMega | isMega | Will return true if the wild pokemon is a mega |
+| isWild | isWild | Will return true if its a wild pokemon |
