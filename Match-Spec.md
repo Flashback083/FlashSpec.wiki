@@ -8,7 +8,10 @@ This page is for specs which only work for matching, that mean a pokeedit or pok
 | dimname | dimname:world | Will return true if pokemon is actually in the dimension named world |
 | knowsmove | knowsmove:Quick_Attack | Will return true if the pokemon have the Quick Attack move (or whatever move you set) |
 | egggroup | egggroup:Mineral | Will return true if the pokemon match which his egg group |
-| hascustomtexture | hascustomtexture:Test | Will return true if the pokemon match which the specified texture |
 | isBoss | isBoss | Will return true if the wild pokemon is a boss, no matter of the level |
 | isMega | isMega | Will return true if the wild pokemon is a mega |
 | isWild | isWild | Will return true if its a wild pokemon |
+| isEnumSpecies | isEnumSpecies:Moltres/Zapdos/Articuno | Will return true if the pokemon is one of the bird listed. Replace space with underscore |
+| isNotEnumSpecies | isNotEnumSpecies:Moltres/Zapdos/Articuno | Will return true if the pokemon is NOT one of the bird listed. Replace space with underscore |
+| isSpec | isSpec:Moltres_form:1/Zapdos_form:1/Articuno_form:1 | Will return true if the pokemon is one of the bird form Galarian listed. Replace space with underscore |
+| isNotSpec | isNotSpec:Moltres_form:1/Zapdos_form:1/Articuno_form:1 | Will return true if the pokemon is NOT one of the bird form Galarian listed. Replace space with underscore |
