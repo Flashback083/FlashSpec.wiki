@@ -15,3 +15,4 @@ This page is for specs which only work for matching, that mean a pokeedit or pok
 | isNotEnumSpecies | isNotEnumSpecies:Moltres/Zapdos/Articuno | Will return true if the pokemon is NOT one of the bird listed. Replace space with underscore |
 | isSpec | isSpec:Moltres_form:1/Zapdos_form:1/Articuno_form:1 | Will return true if the pokemon is one of the bird form Galarian listed. Replace space with underscore |
 | isNotSpec | isNotSpec:Moltres_form:1/Zapdos_form:1/Articuno_form:1 | Will return true if the pokemon is NOT one of the bird form Galarian listed. Replace space with underscore |
+| isFromFishing | isFromFishing | Will return true if the pokemon came from fishing with any pixelmon rod |
