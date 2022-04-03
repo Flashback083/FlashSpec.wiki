@@ -12,7 +12,7 @@ Feel free to add like flag spec like this :
 
     # List of spec flag you wanna create. Be carefull that the flag isnt already used by another plugin! [default: ]
     S:specflags <
-	mark1,
+	mark1
 	mark2
      >
 Then, you can spawn or give a pokemon with the flag by the following commands : <br>
